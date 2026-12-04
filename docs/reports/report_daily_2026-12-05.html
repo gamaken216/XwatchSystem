@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X モニタリングレポート（日次） - 2026-12-05</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Hiragino Sans','Yu Gothic',sans-serif; background:#eef4fb; color:#1a2744; }
+.container { max-width:960px; margin:0 auto; padding:20px; }
+.header { background:linear-gradient(135deg,#1a6fd4,#0ea5e9); color:white; padding:28px; border-radius:16px; margin-bottom:24px; box-shadow:0 4px 20px rgba(26,111,212,0.25); }
+.header h1 { font-size:20px; margin-bottom:6px; }
+.header .meta { font-size:12px; opacity:0.8; }
+.back { display:inline-block; margin-bottom:16px; color:#1a6fd4; text-decoration:none; font-size:13px; font-weight:600; background:white; padding:6px 14px; border-radius:20px; border:1px solid #c5d8f0; }
+.back:hover { background:#e8f1fd; }
+.card { background:white; border-radius:12px; padding:24px; margin-bottom:20px; box-shadow:0 2px 8px rgba(26,111,212,0.06); border:1px solid #c5d8f0; }
+.card-title { font-size:12px; font-weight:700; color:#1a6fd4; text-transform:uppercase; letter-spacing:1px; margin-bottom:16px; padding-bottom:8px; border-bottom:2px solid #0ea5e9; }
+.stats { display:flex; gap:12px; margin-bottom:16px; flex-wrap:wrap; }
+.stat { flex:1; min-width:80px; text-align:center; padding:12px; border-radius:8px; }
+.stat .num { font-size:26px; font-weight:700; }
+.stat .lbl { font-size:11px; margin-top:2px; }
+.person-name { font-size:18px; font-weight:700; margin-bottom:4px; }
+.category-badge { display:inline-block; background:#e8f1fd; color:#1a6fd4; font-size:11px; font-weight:600; padding:2px 8px; border-radius:12px; margin-bottom:12px; }
+.summary-text { background:#f0f6ff; padding:14px; border-radius:8px; line-height:1.7; font-size:14px; margin-bottom:16px; }
+.alert-box { background:#fff5f5; border-left:4px solid #E74C3C; padding:12px 16px; border-radius:0 8px 8px 0; margin-bottom:16px; font-size:13px; }
+.section-label { font-size:13px; font-weight:700; color:#1a2744; margin:16px 0 10px; }
+.tweet-item { border:1px solid #e5e7eb; border-radius:8px; padding:14px; margin-bottom:10px; background:white; }
+.tweet-item:nth-child(even) { background:#fafbfc; }
+.tweet-meta { font-size:12px; color:#6B7280; margin-bottom:6px; }
+.tweet-text { line-height:1.6; font-size:14px; margin-bottom:8px; }
+.tweet-stats { font-size:12px; color:#6B7280; }
+.tweet-link { color:#1a6fd4; text-decoration:none; }
+.tweet-link:hover { text-decoration:underline; }
+.filter-bar { display:flex; gap:8px; margin-bottom:16px; flex-wrap:wrap; align-items:center; }
+.filter-btn { padding:6px 14px; border-radius:20px; border:1.5px solid #c5d8f0; background:white; color:#5a7499; font-size:12px; font-weight:600; cursor:pointer; transition:all 0.2s; }
+.filter-btn:hover, .filter-btn.active { background:#1a6fd4; color:white; border-color:#1a6fd4; }
+.count-badge { font-size:11px; background:#e8f1fd; color:#1a6fd4; padding:2px 6px; border-radius:10px; margin-left:4px; }
+.footer { text-align:center; color:#999; font-size:12px; padding:24px; }
+</style>
+</head>
+<body>
+<div class="container">
+    <a href="../index.html" class="back">← レポート一覧に戻る</a>
+    <div class="header">
+        <h1>X モニタリングレポート（日次）</h1>
+        <div class="meta">2026年12月05日 08:06 生成 ／ 総ツイート 58件</div>
+    </div>
+    <div class="card">
+        <div class="card-title">エグゼクティブサマリー</div>
+        <div class="stats">
+            <div class="stat" style="background:#e8f1fd;color:#1a6fd4;">
+                <div class="num">6</div><div class="lbl">対象人物</div>
+            </div>
+            <div class="stat" style="background:#e8f1fd;color:#1a6fd4;">
+                <div class="num">58</div><div class="lbl">総ツイート数</div>
+            </div>
+            <div class="stat" style="background:#e8f8f5;color:#27AE60;">
+                <div class="num">51</div><div class="lbl">ポジティブ</div>
+            </div>
+            <div class="stat" style="background:#f4f6f7;color:#6B7280;">
+                <div class="num">5</div><div class="lbl">ニュートラル</div>
+            </div>
+            <div class="stat" style="background:#fdedec;color:#E74C3C;">
+                <div class="num">2</div><div class="lbl">ネガティブ</div>
+            </div>
+        </div>
+    </div>
+    <div class="card">
+        <div class="person-name">アスコム</div>
+        <span class="category-badge">出版</span>
+        <div style="display:flex;border-radius:6px;overflow:hidden;height:10px;margin:8px 0 4px;">
+    <div style="width:91%;background:#27AE60;"></div>
+    <div style="width:4%;background:#BDC3C7;"></div>
+    <div style="width:5%;background:#E74C3C;"></div>
+</div>
+<div style="font-size:11px;color:#666;display:flex;gap:12px;margin-bottom:12px;">
+    <span>🟢 ポジティブ 33件</span>
+    <span>⚪ ニュートラル 1件</span>
+    <span>🔴 ネガティブ 2件</span>
+</div>
+        <div class="summary-text">アスコムが出版する書籍について、新刊の紹介や献本された感想、書店での売上ランキング上位ランクイン報告など、ポジティブな投稿が多数を占めています。特に桶井道氏の『月給28万円の会社員が2億貯めた株式投資』や上岡正明氏の『働きながら1億貯めるAI株式投資の全手順』などの投資本やビジネス書が注目を集めています。一方で、一部の著者に関する炎上やトラブルに関連して出版社への対応を求めるネガティブな言及も散見されます。</div>
+        <div class="alert-box">⚠️ 一部の著者（おけいどん氏）のSNS上のやり取りや贈与に関する記述を巡り、出版社としての認識や契約違反の可能性を指摘するネガティブな投稿が確認されています。炎上拡大を防ぐための動向注視が推奨されます。</div>
+        <div class="section-label">全ツイート一覧（36件）</div>
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterTweets('アスコム_001','all',this)">すべて <span class="count-badge">36</span></button>
+            <button class="filter-btn" onclick="filterTweets('アスコム_001','positive',this)">🟢 ポジティブ <span class="count-badge">33</span></button>
+            <button class="filter-btn" onclick="filterTweets('アスコム_001','neutral',this)">⚪ ニュートラル <span class="count-badge">1</span></button>
+            <button class="filter-btn" onclick="filterTweets('アスコム_001','negative',this)">🔴 ネガティブ <span class="count-badge">2</span></button>
+        </div>
+        <div id="tweets-アスコム_001">
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@QhdYoshida（道男 吉田）- 2026-12-04T13:29:23.000Z</div>
+                <div class="tweet-text">参考文献:
+『世界の「頭のいい人」がやっていることを１冊にまとめてみた』
+脳科学者　中野信子著　アスコム
+発売日　2021年9月14日 第１刷
+発売日　2024年9月５日 第27刷
+141ベージからの引用</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/QhdYoshida/status/2128844112342446292" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@kunioist（阿久津 邦夫|読書・本好き）- 2026-12-04T12:50:42.000Z</div>
+                <div class="tweet-text">桶井道さん 
+@okeydon
+ 
+
+月給28万円の会社員が2億貯めた株式投資
+
+アスコム様より献本していただきました。
+
+一発逆転的な本ではないこと。
+そしてしてはいけないこと、コツコツのススメがリアルさを生みます。
+
+実際の銘柄を紹介しながら投資のポイントを紹介しているので、始めやすそう。
+
+#読書</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/kunioist/status/2128834377883013394" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@kunioist（阿久津 邦夫|読書・本好き）- 2026-12-04T03:02:52.000Z</div>
+                <div class="tweet-text">山下勉さん
+
+中野達也さん
+
+リーダーの仕組み化
+
+アスコム様より献本していただきました。
+ありがとうございました。
+
+組織や部署、会社をうまく回す方法を秘めた本書。
+
+まずはリーダー自身が変わること。
+そしてチームでの目線を定めること。</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/kunioist/status/2128686446777438423" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@kirari3888（書店員きらり3888）- 2026-12-03T11:59:32.000Z</div>
+                <div class="tweet-text">桶井道さんより『月給28万円の会社員が2億円貯めた株式投資』をご恵贈いただきました。初心者にもすごくわかりやすくて、生活のペースに合わせてというのも、人に優しいと思いました。装幀のメタリックなスカイブルーも綺麗です。#桶井道　#アスコム</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/kirari3888/status/2128459113046897112" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@giftbook2023（読書のススメ2027）- 2026-12-02T08:00:03.000Z</div>
+                <div class="tweet-text">「本を買って当てよう！」キャンペーン開催中！ 
+ 
+アスコム 様ご提供 老いを生ききる（著／山本學・朝田隆） が当たります！ 
+ 
+書店で1000円（税込）以上購入したレシートでプレゼントに応募できます。 
+ 
+
+https://
+giftbooks.jp/presents/ 
+ 
+『徹子の部屋』（テレビ朝日）で紹介され、話題沸騰！</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/giftbook2023/status/2128036459194274288" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@NickieSkeens（イエローリッチビューティー）- 2026-12-02T03:50:53.000Z</div>
+                <div class="tweet-text">桶井道著『月給28万円の会社員が2億貯めた株式投資』（アスコム）を読んだ。</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/NickieSkeens/status/2127973752365527293" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="negative">
+                <div class="tweet-meta">@66ZSOhXPAo22052（ドラミ（クオンツ投資））- 2026-12-02T01:06:18.000Z</div>
+                <div class="tweet-text">アスコム様
+
+現在かなり炎上しているおけいどんさんが御社との著者で肝心な贈与の点についてのリプのみ非表示にしています。
+
+一度、ご対応をお話しされるのも良いかと思います
+もし、御社の情報やご認識がおけいどんさん側と大きな齟齬がある場合は契約違反などになってきていろんな対応が必要かと。</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/66ZSOhXPAo22052/status/2127932333915611398" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@yuki75868813751（ゆーき）- 2026-12-02T00:34:09.000Z</div>
+                <div class="tweet-text">桶井道著『月給28万円の会社員が2億貯めた株式投資』（アスコム）を読んだ。</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/yuki75868813751/status/2127924243048644945" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@hiroo117（西原宏夫＠人の心に灯をともす）- 2026-12-01T21:30:00.000Z</div>
+                <div class="tweet-text">今日のメルマガ【人の心に灯をともす】は、『笑顔で長生き』です。　   小笠原文雄氏 の『笑って大往生できる人できない人』（アスコム 
+https://
+link.amazon/B0bmtGDpu）の中から、心に響く言葉です。ブログの詳細はこちら→
+https://
+ameblo.jp/hiroo117/</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/hiroo117/status/2127877901085450586" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="negative">
+                <div class="tweet-meta">@66ZSOhXPAo22052（ドラミ（クオンツ投資））- 2026-12-01T06:16:17.000Z</div>
+                <div class="tweet-text">おけいどんさんは都合の悪い質問を非通知にしています。
+
+もしもの話ですが、
+実際は数千万円の贈与があったのに関わらず、1000万円と記載したら、
+出版社のアスコムさんとしても問題視しないのでしょうか？
+
+割と大きい騒ぎになってる気がします。</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/66ZSOhXPAo22052/status/2127647956417540529" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@okeydon（桶井道|おけいどん@投資家×著書9冊）- 2026-11-30T23:40:44.000Z</div>
+                <div class="tweet-text">増刷来い来い
+
+月給28万円の会社員が2億貯めた株式投資(アスコム)、売上好調です。特に、大阪梅田で売れています。ご購入くださった皆様、ありがとうございます</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/okeydon/status/2127548415295046142" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@kazuya_united（書籍編集者 丑久保和哉）- 2026-11-30T23:07:22.000Z</div>
+                <div class="tweet-text">『結局、体調がすべてを支配する』#岡本宗史 #PR
+
+今日から12月、体調を崩しやすい時期に最適の1冊です。"なんとなく体調が悪い"を防ぐ。普段からどう心身を整えるか、食事や睡眠、習慣を見直していきましょう。2-4ページで1項目、合計74項目をエビデンスを交えてご紹介。一家に1冊あると重宝します。</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/kazuya_united/status/2127540015014293656" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@yitD934cs2TThwW（kinome.）- 2026-11-29T14:25:01.000Z</div>
+                <div class="tweet-text">#読了
+「こうやって「考えすぎ」を終わらせる」
+わび
+アスコム
+
+感想　どこかで聞いたが、人が人生で無駄だったと思うことの上位の一つが悩んでいた時間らしい。それを解消する本。個人的に今仕事のある事で今悩んでる。その時間を減らせればいいな。
+
+
+https://
+ascom-inc.jp/books/detail/9
+78-4-7762-1498-4.html
+…</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/yitD934cs2TThwW/status/2127046176239477106" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@sumiyoshikoiwa（書房すみよしシャポー小岩店）- 2026-11-29T09:01:19.000Z</div>
+                <div class="tweet-text">書房すみよしシャポー小岩店、先週のビジネス書売り上げ３位～５位です。
+３位『やっぱり権力』安藤広大(ダイヤモンド社）
+４位『世界の一流は「平日」の夜に何をしているのか』越川慎司(クロスメディア・パブリッシング）
+５位『AI株式投資の全手順』上岡正明（アスコム）</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/sumiyoshikoiwa/status/2126964714563600664" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@junku_takatsuki（ジュンク堂書店 松坂屋高槻店：本と本、人と人とが出会う場所）- 2026-11-29T08:55:52.000Z</div>
+                <div class="tweet-text">⑤『働きながら1億貯めるAI株式投資の全手順』上岡正明　アスコム</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/junku_takatsuki/status/2126963341415588268" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@MARUZENNAGOYA（丸善名古屋本店）- 2026-11-29T05:50:46.000Z</div>
+                <div class="tweet-text">【週間ベストセラー 11/22～11/28　社会・ビジネス】
+①あなたの言葉はなぜ部下に届かないのか　福永寿徳　現代書林 
+②ドーパミン断ち　マイケル・ロング　ダイヤモンド社
+③働きながら１億貯めるＡＩ株式投資の全手順　上岡正明　アスコム</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/MARUZENNAGOYA/status/2126916758615519358" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@book26ts（sea）- 2026-11-29T04:19:28.000Z</div>
+                <div class="tweet-text">『一から料理する元気は残っていない。』
+この一言に泣きたくなるぐらい共感してしまった。そうなんですよ、ご飯を作りたくても作れない、けどコンビニ弁当は飽きてしまって、結局食べない日が続いてしまいアスコム様より『カット野菜でハマるごはん』をご恵贈いただきました
+今の私の救世主</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/book26ts/status/2126893782054617233" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="neutral">
+                <div class="tweet-meta">@SakuradoDesu（さくらどう）- 2026-11-29T03:21:27.000Z</div>
+                <div class="tweet-text">こうして、人は老いていく　衰えていく体との上手なつきあい方
+#広告 楽天ブックス　在庫なし！
+Amazonで探す！→
+https://
+amazon.co.jp/dp/B0CWKY2322?
+tag=sakurado2026-chk-22&linkCode=osi&th=1&psc=1
+…
+#上村理絵 #アスコム
+※定価より高い場合あり</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/SakuradoDesu/status/2126879182965882987" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="neutral">
+                <div class="tweet-meta">@SakuradoDesu（さくらどう）- 2026-11-29T03:18:33.000Z</div>
+                <div class="tweet-text">月給28万円の会社員が2億貯めた株式投資
+#広告 楽天ブックス　在庫なし！
+Amazonで探す！→
+https://
+amazon.co.jp/dp/4776214814?
+tag=sakurado2026-chk-22&linkCode=osi&th=1&psc=1
+…
+#桶井道 #アスコム
+※定価より高い場合あり</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/SakuradoDesu/status/2126878454528528653" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="neutral">
+                <div class="tweet-meta">@SakuradoDesu（さくらどう）- 2026-11-29T03:15:56.000Z</div>
+                <div class="tweet-text">老後ひとり暮らしの壁　身近に頼る人がいない人のための解決策
+#広告 楽天ブックス　在庫なし！
+Amazonで探す！→
+https://
+amazon.co.jp/dp/B0CTM4VM1B?
+tag=sakurado2026-chk-22&linkCode=osi&th=1&psc=1
+…
+#山村秀炯 #アスコム
+※定価より高い場合あり</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/SakuradoDesu/status/2126877795083309452" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@Pelican_Blog（【FIRE】ペリカン☆高配当株と株主優待株のコレクター）- 2026-11-28T23:51:46.000Z</div>
+                <div class="tweet-text">桶井道さん（
+@okeydon
+）から献本していただきました。
+今回は『月給28万円の会社員が2億貯めた株式投資』(アスコム)。手に取ったまま1章全部、読み切ってしまった。もちろん、私も普通の会社員出身なので視点がしっくりきます。この先を読むのが楽しみでなりません。</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/Pelican_Blog/status/2126826413252915487" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@honnoinosisi555（本ノ猪）- 2026-11-28T08:49:18.000Z</div>
+                <div class="tweet-text">「直接的な暴力ではなく、コントロール可能な興奮を伴って発揮される「健全な攻撃性」は、支配的な相手から身を守ることや、交渉において意志を貫くこと、挑戦することなどにつながります。」（鈴木裕介『心療内科医が教える本当の休み方』アスコム、P253）</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/honnoinosisi555/status/2126599300088205698" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@honnoinosisi555（本ノ猪）- 2026-11-28T08:18:50.000Z</div>
+                <div class="tweet-text">「私たちが、いつまでも社会と関わりながら、前向きに健康に生きていくためには、ときには他者のニーズに応えすぎるのをやめ、自分のニーズを満たすことに時間やエネルギーを使う必要があります。」（鈴木裕介『心療内科医が教える本当の休み方』アスコム、P52）</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/honnoinosisi555/status/2126591634439831624" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@ascomfukuda（フクダマイ（ヘンシュウシャ））- 2026-11-26T04:25:57.000Z</div>
+                <div class="tweet-text">本日は「いい風呂の日」
+
+#いい風呂の日  #入浴 #早坂信哉 #免疫力 #自律神経 #銭湯 #温活 #アスコム</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/ascomfukuda/status/2125808252806193429" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@booklinkage（中野健彦／出版プロデューサー）- 2026-11-26T03:08:34.000Z</div>
+                <div class="tweet-text">桶井道さんの『月給28万円の会社員が2億貯めた株式投資』（アスコム）。
+
+書店のレジに並ぶ間にも読める、ゆるやかな導入ページ。そして、対象読者が明快な「まえがき」がいいですね。
+
+本の内容はもちろん、読者を迎え入れる構成にも注目して拝読します。レビューはまた今度。</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/booklinkage/status/2125788775901229339" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@kimiko_mymoji（萩原季実子美文字講師）- 2026-11-25T06:16:44.000Z</div>
+                <div class="tweet-text">【重版】
+左利きの方のためのペン字本が重版になりました手に取っていただいた皆様、出版社アスコム様（
+@AscomBooks
+ ）ありがとうございます
+実際の左利きの読者様（
+@mnosirousagi
+ ）の体験レポもご紹介
+
+重版決定！「左利き」でもすぐ美文字が書けるペン字練習帳 | 
+https://
+mymoji.jp/20261125-2/</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/kimiko_mymoji/status/2125473743783022672" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@jtmr813（TOKYO MORNING RADIO）- 2026-11-23T22:00:41.000Z</div>
+                <div class="tweet-text">【PLEASURE PICK UP】
+
+さらに気になる方は、
+牧田先生の著書「老いを加速させる「糖化」の正体　なぜ人は糖質をやめると若くなるのか」
+がアスコムから発売されています！
+
+詳しくはこちらをチェック！
+ 
+https://
+ascom-inc.jp/books/detail/9
+78-4-7762-1419-9.html
+…
+#ohayomorning #jwave #radiko</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/jtmr813/status/2124986519891148830" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@flierinc（本の要約サービス flier（フライヤー））- 2026-11-23T22:00:03.000Z</div>
+                <div class="tweet-text">本日公開の要約は、『働きながら１億貯める ＡＩ株式投資の全手順』（上岡正明 
+@kamioka01
+ ／アスコム 
+@AscomBooks
+)です！
+
+https://
+flierinc.com/summary/4777
+#フライヤー</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/flierinc/status/2124986359756870022" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@akkimanradio（あっきー｜読書で思考をととのえる）- 2026-11-23T21:20:18.000Z</div>
+                <div class="tweet-text">アスコム様より『あれ、どうなってる？がなくなるリーダーの仕組み化 組織の主体性を引き出すチームコーチングの技術』をご恵贈いただきました。多くの企業で〝成果を出すチーム”を生んできた、いま注目の「チームコーチング」の考え方と技術を紹介。</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/akkimanradio/status/2124976359462314138" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@okeydon（桶井道|おけいどん@投資家×著書9冊）- 2026-11-23T09:47:46.000Z</div>
+                <div class="tweet-text">新刊『月給28万円の会社員が2億貯めた株式投資』(アスコム)、11/26発売
+
+投資をもう一つの労働にしない
+優良株を買ったら売らない
+経済指標は完全無視
+...そんなラクな個別株投資
+
+#PR #Amazon/Amazon associate</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/okeydon/status/2124802074919752084" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@junk_kichijoji（ジュンク堂書店 吉祥寺店）- 2026-11-23T04:42:24.000Z</div>
+                <div class="tweet-text">ビジネス書
+1位/科学的に証明されたやめる習慣大百科/堀田秀吾/ＳＢクリエイティブ
+2位/ドーパミン断ち/マイケル・ロング/ダイヤモンド社
+3位/科学的に証明されたすごい習慣大百科/堀田秀吾/ＳＢクリエイティブ
+4位/働きながら１億貯めるＡＩ株式投資の全手順/上岡正明/アスコム</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/junk_kichijoji/status/2124725227154440241" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@mori_hidekazu（森　英一）- 2026-11-22T12:26:23.000Z</div>
+                <div class="tweet-text">「前向きに生きる」ことに疲れたら読む本　南直哉（アスコム）
+メンタル本によくあるいいところに目を向けよう！とか特技を見つけよう！とかにしんどさを感じていたところに「夢も希望もなくていい！怒りは無駄！他人の承認はいらない！」とバッサリ斬ってくれるので今の自分には気持ちが良い　#読了</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/mori_hidekazu/status/2124479605755249071" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@junku_takatsuki（ジュンク堂書店 松坂屋高槻店：本と本、人と人とが出会う場所）- 2026-11-22T08:31:05.000Z</div>
+                <div class="tweet-text">今週の売上ランキング【ビジネス書】
+①『科学的に証明された やめる習慣大百科』堀田秀吾　ＳＢクリエイティブ
+②『チーズはどこへ消えた?』スペンサー・ジョンソン　扶桑社
+③『働きながら1億貯めるAI株式投資の全手順』上岡正明　アスコム</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/junku_takatsuki/status/2124420390760091718" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@sumiyoshikoiwa（書房すみよしシャポー小岩店）- 2026-11-22T07:02:44.000Z</div>
+                <div class="tweet-text">書房すみよしシャポー小岩店、先週のビジネス書売り上げベスト３です。
+１位『AI株式投資の全手順』上岡正明（アスコム）
+２位『小さな「GIVE」』今井孝（すばる舎）
+３位『ドーパミン断ち』マイケル・ロング(ダイヤモンド社）
+でした。</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/sumiyoshikoiwa/status/2124398156607819995" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@hiroo117（西原宏夫＠人の心に灯をともす）- 2026-11-21T21:30:00.000Z</div>
+                <div class="tweet-text">今日のメルマガ【人の心に灯をともす】は、『脳に知的な貯金を！』です。　  堀田秀吾氏の『頭のいい人が習慣にしている学び方の戦略』(アスコム 
+https://
+link.amazon/B04rPS5Ct）の中から、心に響く言葉です。ブログの詳細はこちら→
+https://
+ameblo.jp/hiroo117/</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/hiroo117/status/2124254023285092530" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@yumepolly（ガネしゃん）- 2026-11-21T01:48:38.000Z</div>
+                <div class="tweet-text">宇宙飛行士はメンタルが強いという自身の勝手な偏見がありました。
+
+自分らしく生きていくにはどうすればいいのかを一緒に考えていく本ということで、手にとってみました。
+
+#どう生きるかつらかったときの話をしよう
+#野口聡一
+#アスコム</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/yumepolly/status/2123956722637451540" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="card">
+        <div class="person-name">科学的に証明された本当のラジオ体操</div>
+        <span class="category-badge">書籍</span>
+        
+        <div class="summary-text">本日の該当ツイートはありませんでした。</div>
+    <div class="card">
+        <div class="person-name">結局、体調がすべてを支配する</div>
+        <span class="category-badge">書籍</span>
+        <div style="display:flex;border-radius:6px;overflow:hidden;height:10px;margin:8px 0 4px;">
+    <div style="width:88%;background:#27AE60;"></div>
+    <div style="width:12%;background:#BDC3C7;"></div>
+    <div style="width:0%;background:#E74C3C;"></div>
+</div>
+<div style="font-size:11px;color:#666;display:flex;gap:12px;margin-bottom:12px;">
+    <span>🟢 ポジティブ 8件</span>
+    <span>⚪ ニュートラル 1件</span>
+    <span>🔴 ネガティブ 0件</span>
+</div>
+        <div class="summary-text">書籍『結局、体調がすべてを支配する』（岡本宗史著）に関する投稿データです。ビジネス書グランプリ2027へのエントリー告知や、献本を受けた読者による内容の紹介、Amazonでの購入報告などが中心となっています。体調管理の重要性に共感するポジティブな感想や、読みやすさを評価する声が見られます。全体として書籍のプロモーションと読者の好意的な反応で構成されています。</div>
+        <div class="section-label">全ツイート一覧（9件）</div>
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterTweets('鼻炎のリセット法_951','all',this)">すべて <span class="count-badge">9</span></button>
+            <button class="filter-btn" onclick="filterTweets('鼻炎のリセット法_951','positive',this)">🟢 ポジティブ <span class="count-badge">8</span></button>
+            <button class="filter-btn" onclick="filterTweets('鼻炎のリセット法_951','neutral',this)">⚪ ニュートラル <span class="count-badge">1</span></button>
+            <button class="filter-btn" onclick="filterTweets('鼻炎のリセット法_951','negative',this)">🔴 ネガティブ <span class="count-badge">0</span></button>
+        </div>
+        <div id="tweets-鼻炎のリセット法_951">
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@AscomBooks（アスコム｜出版社 公式）- 2026-12-04T02:07:55.000Z</div>
+                <div class="tweet-text">#ビジネス書グランプリ2027 
+アスコムエントリー書籍紹介その
+
+【リベラルアーツ部門】
+『結局、体調がすべてを支配する』岡本宗史 著
+
+@soshi_okamoto
+ 
+
+仕事も、遊びも、気分も、体調が10割！
+疲れと不調に振り回されない74の科学
+
+投票はこちらから12月20日まで！
+
+https://
+entry.business-book.jp/vote</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/AscomBooks/status/2128672617788063954" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@yufubooks（ゆふ楽しすぎる読書）- 2026-12-03T07:27:42.000Z</div>
+                <div class="tweet-text">目次に一覧があるので、気になるところからアクセスしてみてください！！！！
+
+『結局、体調がすべてを支配する　疲れと不調に振り回されない74の科学』
+岡本宗史（著）アスコム
+
+
+https://
+link.amazon/B08CbpVuG #ad</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/yufubooks/status/2128390704493994030" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@kanzakimariko（神崎まりこ@読書でごきげん元気になりたい）- 2026-12-03T03:24:53.000Z</div>
+                <div class="tweet-text">◇本書は「ツナグ図書館」の活動を通じて、ご恵贈いただきました◇
+
+結局、体調がすべてを支配する　疲れと不調に振り回されない74の科学
+著者名：岡本宗史
+出版社  : 株式会社アスコム
+
+ちょっとずつでも取り入れますできることはやりたいです。素敵な本をありがとうございました！</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/kanzakimariko/status/2128329599658697068" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@kanzakimariko（神崎まりこ@読書でごきげん元気になりたい）- 2026-12-03T03:15:57.000Z</div>
+                <div class="tweet-text">結局、体調がすべてを支配する　疲れと不調に振り回されない74の科学
+
+そうです！体調悪けりゃ何もできませんって
+
+いろんな不調で仕事、食事、楽しみが年々制限されてきて、この事実は痛感してる。
+
+で、この本では、
+食事、運動、メンタル、もろもろ、</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/kanzakimariko/status/2128327350198902961" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@yufubooks（ゆふ楽しすぎる読書）- 2026-12-02T10:57:47.000Z</div>
+                <div class="tweet-text">また詳しく紹介させてください！！！
+ともかくめちゃくちゃ読みやすくて！分かりやすいです！！！
+
+本書はツナグ図書館を通してアスコム様よりご恵贈いただきました。
+
+『結局、体調がすべてを支配する　疲れと不調に振り回されない74の科学』
+岡本宗史（著）アスコム
+
+
+https://
+link.amazon/B08CbpVuG #ad</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/yufubooks/status/2128081188204224536" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@kazuya_united（書籍編集者 丑久保和哉）- 2026-11-30T23:07:22.000Z</div>
+                <div class="tweet-text">『結局、体調がすべてを支配する』#岡本宗史 #PR
+
+今日から12月、体調を崩しやすい時期に最適の1冊です。"なんとなく体調が悪い"を防ぐ。普段からどう心身を整えるか、食事や睡眠、習慣を見直していきましょう。2-4ページで1項目、合計74項目をエビデンスを交えてご紹介。一家に1冊あると重宝します。</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/kazuya_united/status/2127540015014293656" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="neutral">
+                <div class="tweet-meta">@takashika358（小林タカ鹿）- 2026-11-27T10:30:58.000Z</div>
+                <div class="tweet-text">【ファンクラブ告知】
+
+最新ブログ更新しましたー！
+
+「「結局、体調がすべてを支配する」岡本宗史」
+
+ファンクラブは、こちら！
+
+
+https://
+fanclove.jp/club/takashika
+nitsuiteyuku
+…</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/takashika358/status/2126262500014600249" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@takashika358（小林タカ鹿）- 2026-11-27T10:28:33.000Z</div>
+                <div class="tweet-text">「結局、体調がすべてを支配する」岡本宗史｜小林タカ鹿 
+@takashika358</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/takashika358/status/2126261889198100793" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@anakun_nozomu（のぞむ）- 2026-11-22T09:44:38.000Z</div>
+                <div class="tweet-text">Amazonで、「結局、体調がすべてを支配する」を購入。届きました</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/anakun_nozomu/status/2124438900131459234" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="card">
+        <div class="person-name">こうやって「考えすぎ」を終わらせる</div>
+        <span class="category-badge">書籍</span>
+        <div style="display:flex;border-radius:6px;overflow:hidden;height:10px;margin:8px 0 4px;">
+    <div style="width:90%;background:#27AE60;"></div>
+    <div style="width:10%;background:#BDC3C7;"></div>
+    <div style="width:0%;background:#E74C3C;"></div>
+</div>
+<div style="font-size:11px;color:#666;display:flex;gap:12px;margin-bottom:12px;">
+    <span>🟢 ポジティブ 10件</span>
+    <span>⚪ ニュートラル 1件</span>
+    <span>🔴 ネガティブ 0件</span>
+</div>
+        <div class="summary-text">書籍『こうやって「考えすぎ」を終わらせる』に関する投稿では、著者や読者による読了報告や感想が多く見られます。全国の書店での展開状況や重版決定の告知など、ポジティブな反響が中心となっています。読者からは悩みの解消や仕事への向き合い方について共感の声が寄せられています。</div>
+        <div class="section-label">全ツイート一覧（11件）</div>
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterTweets('「伝える」が「伝わる」に変わるひみつ_255','all',this)">すべて <span class="count-badge">11</span></button>
+            <button class="filter-btn" onclick="filterTweets('「伝える」が「伝わる」に変わるひみつ_255','positive',this)">🟢 ポジティブ <span class="count-badge">10</span></button>
+            <button class="filter-btn" onclick="filterTweets('「伝える」が「伝わる」に変わるひみつ_255','neutral',this)">⚪ ニュートラル <span class="count-badge">1</span></button>
+            <button class="filter-btn" onclick="filterTweets('「伝える」が「伝わる」に変わるひみつ_255','negative',this)">🔴 ネガティブ <span class="count-badge">0</span></button>
+        </div>
+        <div id="tweets-「伝える」が「伝わる」に変わるひみつ_255">
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@012_shiro2（^._.^）- 2026-12-04T04:43:57.000Z</div>
+                <div class="tweet-text">こうやって「考えすぎ」を終わらせる
+
+↑に載せたように甘いものがもたらす意外な効果、すぐにでも実践できる呼吸法などなど
+これを読んでから早速日常に取り入れているけど気持ちが軽くなる気がして良い影響与えてもらってる</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/012_shiro2/status/2128711883243016641" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@Japanese_hare（わび）- 2026-12-04T03:02:32.000Z</div>
+                <div class="tweet-text">TSUTAYA尼崎つかしん店さん
+@books_amatsuka
+ で、「こうやって『考えすぎ』を終わらせる」がめちゃくちゃ素敵に置かれています
+うさぎのぬいぐるみがとてもかわいいですありがとうございます！
+たくさんの方々に読んでもらえているようで、本当にうれしいです！
+引き続き、よろしくお願いします</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/Japanese_hare/status/2128686360643207667" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@Japanese_hare（わび）- 2026-12-02T22:35:28.000Z</div>
+                <div class="tweet-text">「こうやって『考えすぎ』を終わらせる」が、鹿児島のイオンタウン姶良さんでも良い感じに置いてもらってるみたいです！帰省した時によく行くところなので嬉しいです</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/Japanese_hare/status/2128256763917213902" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@20201021hachi8（林 えり｜書籍編集者）- 2026-12-02T10:55:32.000Z</div>
+                <div class="tweet-text">わびさんの『こうやって「考えすぎ」を終わらせる』めっちゃ良かった。
+
+・悩みの原因は「心の弱さ」ではなく、「問題の解決策が見つからないこと」
+・考えすぎる人は悩みを育ててしまう思考を身につけてしまっている</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/20201021hachi8/status/2128080619544703193" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@Japanese_hare（わび）- 2026-12-01T22:41:31.000Z</div>
+                <div class="tweet-text">【まだまだ売れています！】最新刊「こうやって『考えすぎ』を終わらせる」が、また重版が決定しました！読んでいただいた皆様、本当にありがとうございます！ 嬉しい感想も続々と届いています
+もっと多くの方が「考えすぎ」との戦いに終止符を打ち、自分時間を取り戻すことを願っています！！</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/Japanese_hare/status/2127895900119015719" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@yitD934cs2TThwW（kinome.）- 2026-11-29T14:25:01.000Z</div>
+                <div class="tweet-text">#読了
+「こうやって「考えすぎ」を終わらせる」
+わび
+アスコム
+
+感想　どこかで聞いたが、人が人生で無駄だったと思うことの上位の一つが悩んでいた時間らしい。それを解消する本。個人的に今仕事のある事で今悩んでる。その時間を減らせればいいな。
+
+
+https://
+ascom-inc.jp/books/detail/9
+78-4-7762-1498-4.html
+…</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/yitD934cs2TThwW/status/2127046176239477106" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@CANDYvCANDY（木村祥子｜毎朝5時、本で今日を拓く人）- 2026-11-29T09:00:00.000Z</div>
+                <div class="tweet-text">あさ出版さんより、
+素敵な3冊をご恵贈いただきました。
+ありがとうございます！
+
+・『こうやって「考えすぎ」を終わらせる』
+・『あれ、どうなってる？がなくなる リーダーの仕組み化』
+・『労働組合の未来を、デザインする。』
+
+個人、チーム、組織。
+
+一見異なるテーマの3冊ですが、</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/CANDYvCANDY/status/2126964381548265840" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@ii_ebidashi（井々エビ出汁）- 2026-11-24T09:56:11.000Z</div>
+                <div class="tweet-text">わびさん（
+@Japanese_hare
+）よりご恵投いただきました【こうやって「考えすぎ」を終わらせる】読了しました！
+悩みが生じた時の向き合い方、頭の整理の仕方、自分の機嫌を取る方法、どれもとても沁みました…！</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/ii_ebidashi/status/2125166584004309496" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@akkimanradio（あっきー｜読書で思考をととのえる）- 2026-11-22T21:07:03.000Z</div>
+                <div class="tweet-text">前例がない仕事は、実は大きなチャンス。
+
+『こうやって「考えすぎ」を終わらせる』で、印象に残った考え方。
+@Japanese_hare
+
+
+新しい仕事や前例のないプロジェクトを任されると、「失敗したらどうしよう。自分にできるだろうか。」そんな不安が生まれることがある。</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/akkimanradio/status/2124610635900285027" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="neutral">
+                <div class="tweet-meta">@Kino_Sendai（紀伊國屋書店仙台店）- 2026-11-22T10:19:00.000Z</div>
+                <div class="tweet-text">【自己啓発】Xフォロワー数20万人超え！
+
+元・幹部自衛官で現役会社員の人気インフルエンサー・わびさん（
+@Japanese_hare
+)による、「考えすぎ」のループから抜け出し、「悩む時間」を「自分の時間」に変えるための36のコツ。
+『こうやって「考えすぎ」を終わらせる』A10-02で展開中。k.s</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/Kino_Sendai/status/2124447547129200753" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="positive">
+                <div class="tweet-meta">@Japanese_hare（わび）- 2026-11-22T06:20:55.000Z</div>
+                <div class="tweet-text">藤井寺のアバンティブックセンター
+@avanti_book
+ さんに拙著「こうやって『考えすぎ』を終わらせる」がありました！近所の本屋さんに自分の本を置いてもらうのが夢だったので、夢が叶いました！
+地域の本屋さんでも置いてもらえるようになったので、たくさんの方々に読んでもらえると嬉しいです</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/Japanese_hare/status/2124387633937969523" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="card">
+        <div class="person-name">なぜ人は糖質をやめると若くなるのか</div>
+        <span class="category-badge">書籍</span>
+        <div style="display:flex;border-radius:6px;overflow:hidden;height:10px;margin:8px 0 4px;">
+    <div style="width:0%;background:#27AE60;"></div>
+    <div style="width:100%;background:#BDC3C7;"></div>
+    <div style="width:0%;background:#E74C3C;"></div>
+</div>
+<div style="font-size:11px;color:#666;display:flex;gap:12px;margin-bottom:12px;">
+    <span>🟢 ポジティブ 0件</span>
+    <span>⚪ ニュートラル 2件</span>
+    <span>🔴 ネガティブ 0件</span>
+</div>
+        <div class="summary-text">今回のデータは、J-WAVEの番組「#ohayomorning」に関連する書籍紹介の投稿が2件含まれています。牧田先生の著書「老いを加速させる「糖化」の正体　なぜ人は糖質をやめると若くなるのか」の告知を行っています。両方とも公式アカウント等による定型的な宣伝であり、内容は同一のものです。</div>
+        <div class="section-label">全ツイート一覧（2件）</div>
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterTweets('target_7f05d5d9','all',this)">すべて <span class="count-badge">2</span></button>
+            <button class="filter-btn" onclick="filterTweets('target_7f05d5d9','positive',this)">🟢 ポジティブ <span class="count-badge">0</span></button>
+            <button class="filter-btn" onclick="filterTweets('target_7f05d5d9','neutral',this)">⚪ ニュートラル <span class="count-badge">2</span></button>
+            <button class="filter-btn" onclick="filterTweets('target_7f05d5d9','negative',this)">🔴 ネガティブ <span class="count-badge">0</span></button>
+        </div>
+        <div id="tweets-target_7f05d5d9">
+            <div class="tweet-item" data-sentiment="neutral">
+                <div class="tweet-meta">@jtmr813（TOKYO MORNING RADIO）- 2026-11-30T21:58:20.000Z</div>
+                <div class="tweet-text">【PLEASURE PICK UP】
+
+さらに気になる方は、
+牧田先生の著書「老いを加速させる「糖化」の正体　なぜ人は糖質をやめると若くなるのか」
+がアスコムから発売されています！
+
+詳しくはこちらをチェック！
+ 
+https://
+ascom-inc.jp/books/detail/9
+78-4-7762-1419-9.html
+…
+#ohayomorning #jwave #radiko</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/jtmr813/status/2127522644820165108" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+            <div class="tweet-item" data-sentiment="neutral">
+                <div class="tweet-meta">@jtmr813（TOKYO MORNING RADIO）- 2026-11-23T22:00:41.000Z</div>
+                <div class="tweet-text">【PLEASURE PICK UP】
+
+さらに気になる方は、
+牧田先生の著書「老いを加速させる「糖化」の正体　なぜ人は糖質をやめると若くなるのか」
+がアスコムから発売されています！
+
+詳しくはこちらをチェック！
+ 
+https://
+ascom-inc.jp/books/detail/9
+78-4-7762-1419-9.html
+…
+#ohayomorning #jwave #radiko</div>
+                <div class="tweet-stats">❤ 0　🔄 0　
+                    <a href="https://x.com/jtmr813/status/2124986519891148830" target="_blank" class="tweet-link">元のツイートを見る →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="card">
+        <div class="person-name">AIアウトプットの全技法</div>
+        <span class="category-badge">書籍</span>
+        
+        <div class="summary-text">本日の該当ツイートはありませんでした。</div>
+
+<div class="footer">X有名人モニタリングシステム - 自動生成</div>
+</div>
+
+<script>
+function filterTweets(tid, sentiment, btn) {
+    const container = document.getElementById('tweets-' + tid);
+    const items = container.querySelectorAll('.tweet-item');
+    items.forEach(item => {
+        item.style.display = (sentiment === 'all' || item.dataset.sentiment === sentiment) ? '' : 'none';
+    });
+    btn.closest('.filter-bar').querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+}
+</script>
+</body>
+</html>
