@@ -188,6 +188,10 @@ def main():
 
     logger.info("=" * 60)
     logger.info(f"X有名人モニタリングシステム 起動")
+    # 3台のどのPCで動いたかを切り分けられるように残す（2026-12-15）
+    import socket
+    logger.info(f"実行PC: {os.environ.get('COMPUTERNAME') or socket.gethostname()}"
+                f" / 再試行の残り: {os.environ.get('XRETRY_REMAIN', '-')}")
     logger.info(f"レポートタイプ: {report_type}")
     logger.info(f"テストモード: {test_mode}")
     logger.info("=" * 60)

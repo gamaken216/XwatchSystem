@@ -19,7 +19,7 @@
 - 全件0件のときは収集失敗とみなし**管理者（matsmoto.norihito@gmail.com）のみ**へアラートメールを送る。日次レポートだけが pr_all@ascom-inc.jp にも届く
 - **Gemini APIキーはWindowsのユーザー環境変数 `GEMINI_API_KEY` だけに置く**（2026-11-14〜。config.py・settings.jsonに平文で書かない）。PCごとに管理画面の設定から入力すると setx で登録される
 - X認証はcookie方式（ローカルは config.py、Actions用にGitHub Secretsにも保存）。cookie失効が定期的な障害原因になる
-- **収集失敗の切り分け手順：** ①`logs/run_*.log` のサイズを見る（成功日は約5.4KB、失敗日は約2.3KB）②`logs/debug/*.png` を見る — ログイン画面ならCookie失効／「人間であることを確認します」ならbot判定／スピナーのままなら一時的な詰まり ③`Get-ScheduledTaskInfo -TaskName XwatchSystem-Daily` の `LastTaskResult`（0なら起動自体は成功）
+- **収集失敗の切り分け手順：** ①`logs/run_*.log` のサイズを見る（2026-12-15〜冒頭に「実行PC:」を記録。DESKTOP-4VRH9NR＝デスクトップ）（成功日は約5.4KB、失敗日は約2.3KB）②`logs/debug/*.png` を見る — ログイン画面ならCookie失効／「人間であることを確認します」ならbot判定／スピナーのままなら一時的な詰まり ③`Get-ScheduledTaskInfo -TaskName XwatchSystem-Daily` の `LastTaskResult`（0なら起動自体は成功）
 - **3連続失敗で打ち切ったあと、30秒待って未収集ぶんをもう一巡試す**（2026-09-09に追加）。先頭3件がたまたま詰まっただけで残り15件が全滅した実績があるため。Cookie失効時は回復不能なので再試行しない
 - ターゲット別の収集結果はログファイルにも記録される（`print()` は run_silent.vbs 経由だと捨てられるため）
 - **方針（2026-12-15、アスコム側の要望）：遅れてもよいので全ツイートを見られることを優先。** 1冊でも収集に失敗したら（Cookie失効以外）送らずに終了コード75で時間差リトライする。最後の回は取れたぶんで送り、管理者へ一部失敗アラートを出す
