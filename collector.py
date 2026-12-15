@@ -312,7 +312,12 @@ async def search_tweets(cookies, target, max_tweets=100, interval_sec=5):
 
 
 def remove_duplicates(tweets, history_file):
-    """同日内の重複実行時のみツイートを除外する"""
+    """同日内の重複実行時のみツイートを除外する（判定だけ。履歴の書き込みは commit_history）
+
+    2026-12-15: 以前はここで履歴を書き込んでいたため、レポート送信前に止まった実行
+    （PCのスリープ・シャットダウン等）が「取得済み」だけ残し、同じ日の次の実行で
+    その対象が「該当ツイートなし」になっていた（12/14・12/15に発生）。
+    """
     today = datetime.now().strftime("%Y-%m-%d")
     seen_ids = set()
     if os.path.exists(history_file):
@@ -320,11 +325,28 @@ def remove_duplicates(tweets, history_file):
             data = json.load(f)
         if data.get("date") == today:
             seen_ids = set(data.get("ids", []))
-    new_tweets = [t for t in tweets if t["id"] not in seen_ids]
-    seen_ids.update(t["id"] for t in new_tweets)
-    with open(history_file, "w", encoding="utf-8") as f:
-        json.dump({"date": today, "ids": list(seen_ids)}, f)
-    return new_tweets
+    return [t for t in tweets if t["id"] not in seen_ids]
+
+
+def commit_history(collected):
+    """レポート送信が終わったあとに、送ったツイートを当日の履歴へ書き込む"""
+    today = datetime.now().strftime("%Y-%m-%d")
+    for d in collected.values():
+        history_file = d.get("history_file")
+        if not history_file:
+            continue
+        seen_ids = set()
+        if os.path.exists(history_file):
+            try:
+                with open(history_file, "r", encoding="utf-8") as f:
+                    data = json.load(f)
+                if data.get("date") == today:
+                    seen_ids = set(data.get("ids", []))
+            except (OSError, ValueError):
+                pass
+        seen_ids.update(t["id"] for t in d.get("tweets", []))
+        with open(history_file, "w", encoding="utf-8") as f:
+            json.dump({"date": today, "ids": list(seen_ids)}, f)
 
 
 # 3連続失敗で打ち切る前に、一度だけ間を置いて未収集ぶんを試し直す。
@@ -348,7 +370,7 @@ async def _collect_one(cookies, target, max_tweets, interval_sec, days_back, idx
     return {
         "target": target, "tweets": new_tweets,
         "total_found": len(tweets), "new_count": len(new_tweets),
-        "state": state,
+        "state": state, "history_file": history_file,
     }
 
 
@@ -444,7 +466,15 @@ async def collect_all(cookies, targets, max_tweets=100, interval_sec=5, days_bac
                 if j < len(retry_targets) - 1:
                     await asyncio.sleep(interval_sec)
 
-    ok = sum(1 for v in results.values() if not _is_failure(v["state"]))
+    # 打ち切りで一度も試せなかった対象も結果に入れる（レポートで「該当なし」と誤表示させないため）
+    for target in targets:
+        if target["id"] not in results:
+            results[target["id"]] = {
+                "target": target, "tweets": [], "total_found": 0, "new_count": 0,
+                "state": "not_collected",
+            }
+
+    ok = sum(1 for v in results.values() if not _is_failure(v["state"]) and v["state"] != "not_collected")
     logger.info(f"  収集結果: 成功{ok}件 / 失敗{len(results) - ok}件 / 対象{len(targets)}件")
     return results
 

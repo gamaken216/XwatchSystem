@@ -217,7 +217,7 @@ def main():
     MAX_TWEETS_PER_PERSON = cfg["MAX_TWEETS_PER_PERSON"]
     SEARCH_INTERVAL_SEC = cfg["SEARCH_INTERVAL_SEC"]
 
-    from collector import load_targets, collect_all
+    from collector import load_targets, collect_all, commit_history
     from analyzer import analyze_all
     from reporter import generate_web_report, generate_email_html
     from sender import send_all_reports, collect_recipients, send_alert
@@ -241,6 +241,34 @@ def main():
     total = sum(d["new_count"] for d in collected.values())
     logger.info(f"  合計: {total}件の新規ツイート")
 
+    # 一部でも収集に失敗したら、送らずに時間をおいて全件やり直す（2026-12-15〜）。
+    # 「遅くてもよいので全ツイートを見たい」という依頼のため、速さより取りこぼしの無さを優先する。
+    # Cookie失効は待っても直らないので、やり直さずに今あるぶんで送る。
+    partial_failed = [
+        d for d in collected.values()
+        if d.get("state") in ("login", "error", "timeout", "exception", "not_collected")
+    ]
+    if total > 0 and partial_failed:
+        names = "、".join(d["target"]["name"] for d in partial_failed)
+        can_retry = (
+            not test_mode
+            and os.environ.get("XRETRY_REMAIN", "0") != "0"
+            and not any(d.get("state") == "login" for d in partial_failed)
+        )
+        if can_retry:
+            logger.warning(
+                f"  {len(partial_failed)}件の収集に失敗（{names}）。全件そろえるため送信せず、"
+                f"時間をおいて再実行します（残り{os.environ.get('XRETRY_REMAIN')}回）。"
+            )
+            sys.exit(75)
+        logger.warning(f"  {len(partial_failed)}件の収集に失敗（{names}）。取れたぶんで送信し、管理者に知らせます。")
+        if not test_mode:
+            detail = "収集できなかった対象:\n" + "\n".join(
+                f"  - {d['target']['name']}: state={d.get('state')}" for d in partial_failed
+            )
+            send_alert(GMAIL_USER, GMAIL_APP_PASSWORD, [GMAIL_USER],
+                       "一部の対象の収集に失敗（レポートには「確認できませんでした」と表示）", detail)
+
     if total == 0:
         # state を集計して「収集失敗による0件」か「単に新規がない0件」かを切り分ける
         states = [d.get("state", "unknown") for d in collected.values()]
@@ -248,7 +276,8 @@ def main():
         failed = [s for s in states if s in failure_states]
 
         if failed:
-            # 収集が壊れている → 管理者に異常アラートを送る（静かに止まるのを防ぐ）
+            # 収集が壊れている → 管理者（送信元Gmail）だけに異常アラートを送る（静かに止まるのを防ぐ）。
+            # RECIPIENTS は targets.json から補完され pr_all も含むので使わない（2026-12-15）
             if "login" in failed:
                 reason = "Cookie失効の可能性（ログイン画面にリダイレクト）"
             elif failed.count("error") >= failed.count("timeout"):
@@ -272,7 +301,7 @@ def main():
             else:
                 logger.error(f"  収集失敗を検出（{reason}）。アラートメールを送信します。")
                 if not test_mode:
-                    send_alert(GMAIL_USER, GMAIL_APP_PASSWORD, RECIPIENTS, reason, detail)
+                    send_alert(GMAIL_USER, GMAIL_APP_PASSWORD, [GMAIL_USER], reason, detail)
             if "login" not in failed and not test_mode:
                 sys.exit(75)
         else:
@@ -300,6 +329,8 @@ def main():
     )
     if not test_mode:
         _mark_ran_today(report_type)
+        # 送信が済んでから「取得済み」を記録する（途中で止まった実行が取りこぼしを生まないように）
+        commit_history(collected)
 
     logger.info("\n" + "=" * 60)
     logger.info("処理完了")

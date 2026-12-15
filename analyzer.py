@@ -159,6 +159,22 @@ def analyze_all(api_key, model, collected_data):
         tweets = data["tweets"]
         print(f"\n  {target['name']} を分析中... ({len(tweets)}件)")
 
+        # 収集に失敗した対象を「該当ツイートなし」と誤って伝えない（2026-12-15）
+        if not tweets and data.get("state") in ("error", "timeout", "login", "exception", "not_collected"):
+            results[tid] = {
+                "target": target,
+                "tweets": tweets,
+                "analysis": {
+                    "summary": "本日はXからの収集に失敗したため、確認できませんでした（該当なしではありません）。",
+                    "sentiment": {"positive": 0, "negative": 0, "neutral": 0},
+                    "categories": {},
+                    "top_tweets": [],
+                    "alert": None,
+                    "tweet_details": [],
+                },
+            }
+            continue
+
         try:
             analysis = analyze_tweets(api_key, model, target, tweets)
         except QuotaExhaustedError:
