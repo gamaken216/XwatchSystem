@@ -12,9 +12,7 @@
             ],
             "category": "出版",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -28,9 +26,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -43,9 +39,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -58,10 +52,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "matsmoto.norihito@gmail.com",
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -74,9 +65,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -89,9 +78,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -104,9 +91,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -120,9 +105,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -135,9 +118,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -150,9 +131,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -165,9 +144,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -180,9 +157,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -195,9 +170,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -210,9 +183,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -225,9 +196,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -242,9 +211,7 @@
             ],
             "category": "書籍",
             "client": "default",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -257,9 +224,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -272,9 +237,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -287,9 +250,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         },
         {
@@ -302,9 +263,7 @@
             "exclude_keywords": [],
             "category": "書籍",
             "client": "ascom",
-            "recipients": [
-                "pr_all@ascom-inc.jp"
-            ],
+            "recipients": [],
             "enabled": true
         }
     ]
